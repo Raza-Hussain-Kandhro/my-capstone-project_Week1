@@ -1,0 +1,9 @@
+---
+alwaysApply: true
+---
+
+# Project Guidelines
+
+- Stack: React, Vite, Tailwind CSS
+- Style: Clean, modular, functional components
+- Commits: Use Conventional Commits standard (e.g., feat:, docs:, chore:)
