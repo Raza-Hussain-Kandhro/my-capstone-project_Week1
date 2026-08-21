@@ -7,3 +7,9 @@ alwaysApply: true
 - Stack: React, Vite, Tailwind CSS
 - Style: Clean, modular, functional components
 - Commits: Use Conventional Commits standard (e.g., feat:, docs:, chore:)
+
+## Form & UI Conventions
+
+1. **Form Validation:** Every form input must have explicit validation logic (e.g., regex, min/max length) and render inline error messages bound with `aria-describedby`.
+2. **Accessibility (a11y):** All form controls must have explicit `<label>` elements with matching `htmlFor` attributes and include `aria-invalid` when in an error state.
+3. **Form Submission:** All form submit handlers must explicitly call `e.preventDefault()` and handle loading/disabled states during submission.
